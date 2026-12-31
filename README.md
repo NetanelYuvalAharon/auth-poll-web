@@ -14,7 +14,7 @@ polls**.
 
 ## Run
 
-Requires Node.js 20+ and a running `auth-poll-server`.
+Requires Node.js 22.22.3+, 24.15+ or 26+ (Angular 22's minimum) and a running `auth-poll-server`.
 
 ```powershell
 npm install
@@ -24,6 +24,21 @@ npm start
 Opens on `https://localhost:4200`. `npm start` generates a self-signed certificate in `./certs`;
 accept the browser warning. The API URL is set in
 `src/environments/environment*.ts` (default `https://localhost:3000/api`).
+
+## Tests
+
+Unit tests use [Vitest](https://vitest.dev) through Angular's test runner (`@angular/build:unit-test`),
+in a simulated browser (jsdom). They don't need the API server: HTTP calls go to Angular's
+`HttpTestingController`.
+
+```powershell
+npm test                     # watch mode: re-runs on every change
+npm test -- --watch=false    # run once
+```
+
+Tests sit next to the code as `*.spec.ts`; shared test data and helpers are in `src/app/testing/`.
+They cover the auth service, interceptor and guards, the poll service, the countdown and status
+helpers, and the login, new poll, poll and pie components.
 
 ## How polls work
 
