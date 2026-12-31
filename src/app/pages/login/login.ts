@@ -6,7 +6,7 @@ import { AuthService, errorMessage } from '../../core/auth.service';
 @Component({
   selector: 'app-login',
   imports: [ReactiveFormsModule, RouterLink],
-  changeDetection: ChangeDetectionStrategy.Eager,
+  changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="card">
       <h1>Log in</h1>

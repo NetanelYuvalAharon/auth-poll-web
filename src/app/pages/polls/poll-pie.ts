@@ -84,7 +84,7 @@ const point = (angle: number, radius: number) => ({
       </figure>
     }
   `,
-  changeDetection: ChangeDetectionStrategy.Eager,
+  changeDetection: ChangeDetectionStrategy.OnPush,
   styles: `
     .pie {
       display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
