@@ -40,6 +40,9 @@ Tests sit next to the code as `*.spec.ts`; shared test data and helpers are in `
 They cover the auth service, interceptor and guards, the poll service, the countdown and status
 helpers, and the login, new poll, poll and pie components.
 
+On GitHub, the **CI** workflow (`.github/workflows/ci.yml`) runs the tests and the production
+build on every pull request and after each merge to `main`.
+
 ## How polls work
 
 - **Create**: a question (up to 255 characters), 2–4 options and a duration of 1–60 minutes.
