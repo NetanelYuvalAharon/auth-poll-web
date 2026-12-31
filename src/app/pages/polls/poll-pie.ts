@@ -1,4 +1,4 @@
-import { Component, computed, input, signal } from '@angular/core';
+import { Component, computed, input, signal, ChangeDetectionStrategy } from '@angular/core';
 import { PollOption } from '../../core/poll.models';
 
 /**
@@ -84,6 +84,7 @@ const point = (angle: number, radius: number) => ({
       </figure>
     }
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: `
     .pie {
       display: flex; flex-wrap: wrap; align-items: center; justify-content: center;

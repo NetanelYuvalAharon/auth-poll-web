@@ -1,4 +1,4 @@
-import { Component, OnInit, inject, signal } from '@angular/core';
+import { Component, OnInit, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { errorMessage } from '../../core/auth.service';
 import { Poll } from '../../core/poll.models';
@@ -8,6 +8,7 @@ import { liveStatus, nowSignal, timeLeft } from './poll-status';
 @Component({
   selector: 'app-poll-list',
   imports: [RouterLink],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <div class="card wide">
       <div class="row-between">

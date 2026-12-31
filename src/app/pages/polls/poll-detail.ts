@@ -1,4 +1,4 @@
-import { Component, DestroyRef, OnInit, computed, effect, inject, input, signal } from '@angular/core';
+import { Component, DestroyRef, OnInit, computed, effect, inject, input, signal, ChangeDetectionStrategy } from '@angular/core';
 import { DatePipe } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import { errorMessage } from '../../core/auth.service';
@@ -18,6 +18,7 @@ const jitter = (ms: number) => Math.round(ms * (0.8 + Math.random() * 0.4));
 @Component({
   selector: 'app-poll-detail',
   imports: [DatePipe, RouterLink, PollPie],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <div class="card wide">
       @if (poll(); as p) {
