@@ -1,6 +1,6 @@
 # auth-poll-web
 
-Angular 20 (standalone components, signals) client for `auth-poll-server`: **authentication and
+Angular 22 (standalone components, signals) client for `auth-poll-server`: **authentication and
 polls**.
 
 | Page      | Path         | Access          | What it does                                             |

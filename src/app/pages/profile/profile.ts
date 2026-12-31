@@ -1,10 +1,11 @@
-import { Component, OnInit, inject, signal } from '@angular/core';
+import { Component, OnInit, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import { DatePipe } from '@angular/common';
 import { AuthService, errorMessage } from '../../core/auth.service';
 
 @Component({
   selector: 'app-profile',
   imports: [DatePipe],
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <div class="card">
       @if (auth.currentUser(); as user) {
