@@ -5,7 +5,7 @@ import { AuthService } from './core/auth.service';
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet, RouterLink, RouterLinkActive],
-  changeDetection: ChangeDetectionStrategy.Eager,
+  changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     @if (auth.isLoggedIn()) {
       <nav class="topnav">

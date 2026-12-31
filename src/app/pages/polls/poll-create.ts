@@ -29,7 +29,7 @@ const optionControl = () =>
 @Component({
   selector: 'app-poll-create',
   imports: [ReactiveFormsModule, RouterLink],
-  changeDetection: ChangeDetectionStrategy.Eager,
+  changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="card wide">
       <h1>New poll</h1>

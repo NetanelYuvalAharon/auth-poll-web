@@ -18,7 +18,7 @@ const jitter = (ms: number) => Math.round(ms * (0.8 + Math.random() * 0.4));
 @Component({
   selector: 'app-poll-detail',
   imports: [DatePipe, RouterLink, PollPie],
-  changeDetection: ChangeDetectionStrategy.Eager,
+  changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="card wide">
       @if (poll(); as p) {

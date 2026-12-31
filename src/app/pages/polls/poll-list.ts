@@ -8,7 +8,7 @@ import { liveStatus, nowSignal, timeLeft } from './poll-status';
 @Component({
   selector: 'app-poll-list',
   imports: [RouterLink],
-  changeDetection: ChangeDetectionStrategy.Eager,
+  changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="card wide">
       <div class="row-between">
